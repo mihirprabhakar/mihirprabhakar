@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Hi, I’m Mihir, an aspiring Full-Stack Developer passionate about building scalable and user-friendly web applications. I have hands-on experience with technologies like HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, Node.js, Express, MySQL, and Mongo Db,  along with programming in Java, Python, and C. Currently, I’m focused on strengthening my Data Structures and Algorithms skills in Java while working on real-world projects like an e-commerce platform to sharpen my development abilities. I enjoy writing clean, efficient code and continuously learning new technologies to grow as a software engineer.
+Hi, I’m Mihir, an aspiring Full-Stack Developer passionate about building scalable and user-friendly web applications. I have hands-on experience with technologies like HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, Node.js, Express, MySQL, and Mongo DB,  along with programming in Java, Python, C++, and C. Currently, I’m focused on strengthening my Data Structures and Algorithms skills in Java while working on real-world projects like an e-commerce platform to sharpen my development abilities. I enjoy writing clean, efficient code and continuously learning new technologies to grow as a software engineer.
 
 ## 🌐 Socials:
 
